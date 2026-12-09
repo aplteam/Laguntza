@@ -1,4 +1,6 @@
 (
+ '* 7.3.0 ⋄ 2026-12-09'
+ '  * New version of MarkAPL (16.1.0) with improvements and fixes to themes/CSS'
  '* 7.2.0 ⋄ 2026-11-01'
  '  * Package updated: `MarkAPL` (16) with massive improvements'
  '  * Help page regarding links corrected'
